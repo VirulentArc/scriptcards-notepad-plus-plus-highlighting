@@ -1,0 +1,5 @@
+ScriptCards Highlighting for Notepad++
+Version: 1.0.0
+
+First public release.
+Includes dark and light Notepad++ UDL files plus EnhanceAnyLexer configuration.

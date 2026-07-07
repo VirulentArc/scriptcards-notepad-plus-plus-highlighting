@@ -1,0 +1,19 @@
+!script {{
+  --/| ===========================================================================
+  --/| Script Name : ScriptCards Notepad++ Highlighting Test
+  --/| Version     : 1.0.0
+  --/| ===========================================================================
+  --#title|Highlighting Test
+  --#whisper|self
+  --&TokenID|[@SC_SelectedTokens(0)]
+  --&HRStyle|style="border-bottom:2px solid #7A2008;padding-bottom:2px;letter-spacing:.8px;text-shadow:.6px 0 0 currentColor;"
+  --?"[&TokenID]" -eq "" -or "[&TokenID]" -eq "undefined"|NoSelectedToken
+  --+Output|[t style='width:100%;'][tr][td style='padding:2px;'][b]Hello[/b][/td][/tr][/t]
+  --+Button|[rbutton]Run Test::RunTest[/rbutton]
+  -->RunTest|
+  --X|
+
+  --:NoSelectedToken|
+  --+No Token|Please select a token.
+  --X|
+}}

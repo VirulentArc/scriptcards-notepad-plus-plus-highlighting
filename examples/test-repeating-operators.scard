@@ -1,0 +1,8 @@
+!script {{
+  --/| Repeating-section command highlighting test
+  --Rfind|@{selected|character_id};repeating_spell-1;spellname;Hunter's Mark
+  --Rfirst|@{selected|character_id};repeating_spell-1
+  --Rnext|@{selected|character_id};repeating_spell-1
+  --Rbyindex|@{selected|character_id};repeating_spell-1;0
+  --Rbysectionid|@{selected|character_id};repeating_spell-1;-ABC123
+}}
